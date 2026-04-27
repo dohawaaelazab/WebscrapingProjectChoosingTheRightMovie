@@ -1,17 +1,17 @@
-# 🎬 Web Scraping Project: Choosing the Right Movie
+# 🎬 Web Scraping Project: Choosing the Right Book
 
-This project is a Python-based web scraper that helps users find movies based on their preferred genre. It automatically extracts relevant movie data from a website and presents it in a structured format.
+This project is a Python-based web scraper that helps users find Books based on their preferred genre. It automatically extracts relevant book data from a website and presents it in a structured format.
 
 ---
 
 ## 📌 Project Motivation
 
-Choosing a movie can be overwhelming due to the large number of options available.  
+Choosing a book can be overwhelming due to the large number of options available.  
 This project was created to:
 
 - Practice **web scraping with Python**
 - Work with real-world, unstructured data
-- Build a useful tool that filters movies by genre
+- Build a useful tool that filters books by genre
 
 ---
 
@@ -35,10 +35,10 @@ This project was created to:
 
 ## 🛠️ How It Works
 
-1. The user selects or inputs a movie genre
+1. The user selects or inputs a book genre
 2. The script sends a request to the target website
 3. HTML content is parsed using BeautifulSoup
-4. Relevant movie data is extracted:
+4. Relevant book data is extracted:
    - Title
    - Price
 5. Results are displayed in the console
@@ -49,6 +49,6 @@ This project was created to:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/dohawaaelazab/WebscrapingProjectChoosingTheRightMovie.git
+git clone https://github.com/dohawaaelazab/WebscrapingProjectChoosingTheRightbook.git
 ```
 2. Run the main2.py file
