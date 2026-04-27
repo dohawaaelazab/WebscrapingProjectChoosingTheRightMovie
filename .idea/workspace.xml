@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ae0d8895-cd4f-4f59-8f2f-dba9a7c9c57e" name="Changes" comment="learning Beautifulsoup">
-      <change afterPath="$PROJECT_DIR$/walkthrough.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Scrapy Learning/script_1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main2.py" beforeDir="false" afterPath="$PROJECT_DIR$/main2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codesnippets/Python Web Scraping/02 - Requests &amp; Data Filtrations/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/codesnippets/Python Web Scraping/03 - Functionalities for Scraping Project/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/walkthrough.py" beforeDir="false" afterPath="$PROJECT_DIR$/walkthrough.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +50,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.main.executor": "Run",
+    "Python.script_!.executor": "Run",
     "Python.walkthrough.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -121,7 +122,15 @@
       <option name="project" value="LOCAL" />
       <updated>1777133224291</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="learning Beautifulsoup">
+      <option name="closed" value="true" />
+      <created>1777310029817</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1777310029817</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
